@@ -25,6 +25,7 @@ public final class ParallaxCreativeTabs {
                                     .getDefaultInstance())
                             .displayItems((parameters, output) -> {
                                 output.accept(ParallaxItems.ASTRALITE_CRYSTAL.get());
+                                output.accept(ParallaxItems.ASTRALITE_BLOCK.get());
                             })
                             .build()
             );

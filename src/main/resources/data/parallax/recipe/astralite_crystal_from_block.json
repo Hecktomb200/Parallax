@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "item": "parallax:astralite_block"
+    }
+  ],
+  "result": {
+    "count": 9,
+    "id": "parallax:astralite_crystal"
+  }
+}

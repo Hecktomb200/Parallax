@@ -5,6 +5,7 @@ import net.minecraft.world.item.Item;
 import net.neoforged.bus.api.IEventBus;
 import net.neoforged.neoforge.registries.DeferredItem;
 import net.neoforged.neoforge.registries.DeferredRegister;
+import net.minecraft.world.item.BlockItem;
 
 /**
  * Registers all items belonging to Parallax.
@@ -28,6 +29,11 @@ public final class ParallaxItems {
                     "astralite_crystal",
                     new Item.Properties()
             );
+    /**
+     * Inventory representation of the Astralite Block.
+     */
+    public static final DeferredItem<BlockItem> ASTRALITE_BLOCK =
+            ITEMS.registerSimpleBlockItem(ParallaxBlocks.ASTRALITE_BLOCK);
 
     private ParallaxItems() {
         // Registry classes should not be instantiated.

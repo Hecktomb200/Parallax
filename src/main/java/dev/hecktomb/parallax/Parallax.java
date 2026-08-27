@@ -1,6 +1,7 @@
 package dev.hecktomb.parallax;
 
 import com.mojang.logging.LogUtils;
+import dev.hecktomb.parallax.registry.ParallaxBlocks;
 import dev.hecktomb.parallax.registry.ParallaxCreativeTabs;
 import dev.hecktomb.parallax.registry.ParallaxItems;
 import net.neoforged.bus.api.IEventBus;
@@ -23,6 +24,7 @@ public final class Parallax {
     public static final Logger LOGGER = LogUtils.getLogger();
 
     public Parallax(IEventBus modEventBus, ModContainer modContainer) {
+        ParallaxBlocks.register(modEventBus);
         ParallaxItems.register(modEventBus);
         ParallaxCreativeTabs.register(modEventBus);
 
