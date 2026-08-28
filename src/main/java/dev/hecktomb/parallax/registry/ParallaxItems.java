@@ -6,6 +6,7 @@ import net.neoforged.bus.api.IEventBus;
 import net.neoforged.neoforge.registries.DeferredItem;
 import net.neoforged.neoforge.registries.DeferredRegister;
 import net.minecraft.world.item.BlockItem;
+import net.minecraft.world.item.SwordItem;
 
 /**
  * Registers all items belonging to Parallax.
@@ -34,6 +35,21 @@ public final class ParallaxItems {
      */
     public static final DeferredItem<BlockItem> ASTRALITE_BLOCK =
             ITEMS.registerSimpleBlockItem(ParallaxBlocks.ASTRALITE_BLOCK);
+
+    public static final DeferredItem<SwordItem> ASTRALITE_BLADE =
+            ITEMS.register(
+                    "astralite_blade",
+                    () -> new SwordItem(
+                            ParallaxToolTiers.ASTRALITE,
+                            new Item.Properties().attributes(
+                                    SwordItem.createAttributes(
+                                            ParallaxToolTiers.ASTRALITE,
+                                            3,
+                                            -2.4F
+                                    )
+                            )
+                    )
+            );
 
     private ParallaxItems() {
         // Registry classes should not be instantiated.
