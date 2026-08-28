@@ -2,5 +2,7 @@
   "item.parallax.astralite_crystal": "Astralite Crystal",
   "block.parallax.astralite_block": "Block of Astralite",
   "item.parallax.astralite_blade": "Astralite Blade",
-  "itemGroup.parallax": "Parallax"
+  "itemGroup.parallax": "Parallax",
+  "tooltip.parallax.astral_charge": "Astral Charge: %s / %s",
+  "tooltip.parallax.astralite_blade_ability": "Right-click: release an Astral Pulse"
 }

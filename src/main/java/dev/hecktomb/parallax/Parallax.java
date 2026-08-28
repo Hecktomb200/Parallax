@@ -4,6 +4,7 @@ import com.mojang.logging.LogUtils;
 import dev.hecktomb.parallax.registry.ParallaxBlocks;
 import dev.hecktomb.parallax.registry.ParallaxCreativeTabs;
 import dev.hecktomb.parallax.registry.ParallaxItems;
+import dev.hecktomb.parallax.registry.ParallaxDataComponents;
 import net.neoforged.bus.api.IEventBus;
 import net.neoforged.fml.ModContainer;
 import net.neoforged.fml.common.Mod;
@@ -24,6 +25,7 @@ public final class Parallax {
     public static final Logger LOGGER = LogUtils.getLogger();
 
     public Parallax(IEventBus modEventBus, ModContainer modContainer) {
+        ParallaxDataComponents.register(modEventBus);
         ParallaxBlocks.register(modEventBus);
         ParallaxItems.register(modEventBus);
         ParallaxCreativeTabs.register(modEventBus);

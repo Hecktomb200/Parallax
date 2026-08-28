@@ -7,6 +7,7 @@ import net.neoforged.neoforge.registries.DeferredItem;
 import net.neoforged.neoforge.registries.DeferredRegister;
 import net.minecraft.world.item.BlockItem;
 import net.minecraft.world.item.SwordItem;
+import dev.hecktomb.parallax.content.item.AstraliteBladeItem;
 
 /**
  * Registers all items belonging to Parallax.
@@ -36,18 +37,23 @@ public final class ParallaxItems {
     public static final DeferredItem<BlockItem> ASTRALITE_BLOCK =
             ITEMS.registerSimpleBlockItem(ParallaxBlocks.ASTRALITE_BLOCK);
 
-    public static final DeferredItem<SwordItem> ASTRALITE_BLADE =
+    public static final DeferredItem<AstraliteBladeItem> ASTRALITE_BLADE =
             ITEMS.register(
                     "astralite_blade",
-                    () -> new SwordItem(
+                    () -> new AstraliteBladeItem(
                             ParallaxToolTiers.ASTRALITE,
-                            new Item.Properties().attributes(
-                                    SwordItem.createAttributes(
-                                            ParallaxToolTiers.ASTRALITE,
-                                            3,
-                                            -2.4F
+                            new Item.Properties()
+                                    .attributes(
+                                            AstraliteBladeItem.createAttributes(
+                                                    ParallaxToolTiers.ASTRALITE,
+                                                    3,
+                                                    -2.4F
+                                            )
                                     )
-                            )
+                                    .component(
+                                            ParallaxDataComponents.ASTRAL_CHARGE.get(),
+                                            0
+                                    )
                     )
             );
 
